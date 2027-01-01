@@ -54,7 +54,7 @@ To be sure a file is ours, compare its SHA-256 with the one on the [download pag
 
 ## Price
 
-Everything is free for 30 days, without an account. After that it costs $12 a year or $25 once. See the [prices](https://multiconnectiondownloader.com/pricing).
+The beta is free, with no day limit and no account. MCD 1.0 starts with 30 free days. After that it costs $12 a year or $25 once. See the [prices](https://multiconnectiondownloader.com/pricing).
 
 ## Help
 
